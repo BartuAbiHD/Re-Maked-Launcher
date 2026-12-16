@@ -1,0 +1,41 @@
+# Re-Maked Launcher catalog. Sign after every change: packaging/sign-catalog.ps1
+
+[[apps]]
+id = "apple-music-re-maked"
+name = "Apple Music Re-Maked"
+tagline = "Lightweight Apple Music client"
+color = [233, 64, 87]
+ink_light = [176, 30, 52]
+ink_dark = [255, 138, 155]
+repo = "BartuAbiHD/Apple-Music-Re-Maked"
+kind = "official"
+publisher = "BartuAbiHD"
+icon_url = "https://raw.githubusercontent.com/BartuAbiHD/Re-Maked-Launcher/main/catalog/icons/apple-music-re-maked-a0ac76c878184f49088fbca9a64758bb2ce7086977776313256687e555a0fbd0.png"
+icon_sha256 = "a0ac76c878184f49088fbca9a64758bb2ce7086977776313256687e555a0fbd0"
+desktop_categories = ["AudioVideo"]
+startup_wm_class = "apple-music-re-maked"
+
+[apps.details]
+headline = "Apple Music in a native, lightweight client"
+about = "An Apple Music client for Windows, written in Rust, with a mini player, an equalizer and Discord Rich Presence. Turkish and English."
+platforms = "Windows"
+
+[[apps]]
+id = "whatsrustapp"
+name = "WhatsRustApp"
+tagline = "Unofficial WhatsApp desktop client"
+color = [31, 160, 110]
+ink_light = [17, 110, 74]
+ink_dark = [92, 214, 165]
+repo = "BartuAbiHD/WhatsRustApp"
+kind = "official"
+publisher = "BartuAbiHD"
+icon_url = "https://raw.githubusercontent.com/BartuAbiHD/Re-Maked-Launcher/main/catalog/icons/whatsrustapp-879d64b578130d19d458966b92a3fc52bc6a1a282f4fa6adea90d0c7a0bd3a1f.png"
+icon_sha256 = "879d64b578130d19d458966b92a3fc52bc6a1a282f4fa6adea90d0c7a0bd3a1f"
+desktop_categories = ["Network"]
+startup_wm_class = "whatsrustapp"
+
+[apps.details]
+headline = "WhatsApp on your desktop, written in Rust"
+about = "An unofficial Windows desktop client for WhatsApp, with tray icon and notifications. Not affiliated with WhatsApp."
+platforms = "Windows"

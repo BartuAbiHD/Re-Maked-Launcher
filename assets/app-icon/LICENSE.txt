@@ -1,0 +1,1 @@
+The icons in this folder are original to this project and licensed under AGPL-3.0, like the rest of it.
